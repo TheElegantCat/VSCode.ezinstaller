@@ -2,31 +2,46 @@
 
 ![Banner](docs/images/vscode-portable.svg)
 
-Badges: 
 - ![License](https://img.shields.io/badge/license-MIT-blue.svg)
 - ![PowerShell](https://img.shields.io/badge/PowerShell-5%2B-5391FE)
 - ![Windows](https://img.shields.io/badge/Windows-10%2F11-blue)
 
-Description
-- Script PowerShell pour installer Visual Studio Code en mode portable dans le dossier `Temp` de Windows (`%TEMP%\VSCode-Portable`).
-- Télécharge l’archive portable officielle, extrait vers `App/`, configure un profil `data/`, installe les extensions (depuis `.vsix` locaux et/ou via IDs Marketplace), puis lance VS Code.
-- Ne nécessite pas de droits administrateur. Idéal pour postes partagés (lycée, bibliothèques, etc.).
+Overview
+- PowerShell script that installs Visual Studio Code in portable mode into the Windows Temp folder (`%TEMP%\VSCode-Portable`).
+- Downloads the official portable archive, extracts to `App/`, creates a portable `data/` profile, installs extensions (from local `.vsix` files and/or by Marketplace IDs), then launches VS Code.
+- No admin privileges required — perfect for shared PCs (school, library, etc.).
 
-Fonctionnalités
-- Installation portable auto-contenue (tout dans `%TEMP%\VSCode-Portable`).
-- Extensions installées depuis `extensions/` ou via IDs (par défaut inclut `openai.chatgpt`, Python, HTML/CSS/JS, Java, micro:bit).
-- Lancement automatique de VS Code avec le profil portable.
+Features
+- Self-contained portable install (everything under `%TEMP%\VSCode-Portable`).
+- Extensions installed from `extensions/` (.vsix) or by IDs via Marketplace.
+- Includes useful defaults: `openai.chatgpt`, Python, HTML/CSS/JS, Java, micro:bit.
+- Automatically launches VS Code with the portable profile.
 
-Aperçu
+Flow
 ![Flow](docs/images/installer-flow.svg)
 
-Utilisation rapide
-- Clic droit sur `Install-VSCodePortable.ps1` > Exécuter avec PowerShell.
-- Options: `-Force` (forcer re-téléchargement), `-NoLaunch` (ne pas lancer VS Code).
-- Pour un usage hors-ligne: placez vos `.vsix` dans `extensions/`.
+Quick Start
+- Right‑click `Install-VSCodePortable.ps1` > Run with PowerShell.
+- Options: `-Force` (force re-download/reinstall), `-NoLaunch` (do not open VS Code).
+- Offline usage: place your `.vsix` files in `extensions/`.
 
-Documentation FR
-- Voir `README.fr.md` pour plus de détails et les explications en français.
+Paths
+- VS Code: `%TEMP%\VSCode-Portable\App\Code.exe`
+- Portable data/extensions: `%TEMP%\VSCode-Portable\App\data`
 
-Licence
-- Ce projet est proposé sous licence MIT. Voir `LICENSE`.
+Default Extensions (IDs)
+- ChatGPT (official): `openai.chatgpt`
+- Python: `ms-python.python`, `ms-toolsai.jupyter`
+- HTML/CSS/JS: `esbenp.prettier-vscode`, `dbaeumer.vscode-eslint`, `ritwickdey.LiveServer`
+- Java: `vscjava.vscode-java-pack`
+- micro:bit: `microbit-foundation.microbit-micropython`
+
+Notes
+- If the Marketplace is blocked on your network, use offline `.vsix` in `extensions/`.
+- The installer downloads from `update.code.visualstudio.com` and falls back to `curl.exe` if needed.
+
+Language
+- Looking for French? See `README.fr.md`.
+
+License
+- MIT — see `LICENSE`.
