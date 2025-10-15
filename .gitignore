@@ -1,0 +1,16 @@
+# Windows / misc
+Thumbs.db
+Desktop.ini
+*.log
+*.tmp
+
+# VS Code
+.vscode/
+
+# Portable payload/cache
+VSCode-Portable/
+*.zip
+
+# Extensions binaries (keep repo light)
+*.vsix
+

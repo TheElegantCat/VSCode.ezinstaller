@@ -1,0 +1,12 @@
+# Liste d’IDs d’extensions à installer si aucun .vsix n’est présent dans ce dossier.
+# Une ligne par extension Marketplace (publisher.extensionId)
+# Supprimez/ajoutez selon vos besoins.
+
+openai.chatgpt
+ms-python.python
+ms-toolsai.jupyter
+esbenp.prettier-vscode
+dbaeumer.vscode-eslint
+ritwickdey.LiveServer
+vscjava.vscode-java-pack
+microbit-foundation.microbit-micropython
