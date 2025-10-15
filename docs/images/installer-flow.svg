@@ -1,0 +1,61 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="940" height="240" viewBox="0 0 940 240">
+  <defs>
+    <style>
+      .box { fill:#0b5; stroke:#064; stroke-width:2; rx:8; ry:8; }
+      .box2 { fill:#08c; stroke:#046; stroke-width:2; rx:8; ry:8; }
+      .text { font: 14px/1.4 -apple-system,BlinkMacSystemFont,Segoe UI,Roboto,Arial,sans-serif; fill:#fff; }
+      .arrow { stroke:#555; stroke-width:2; fill:none; marker-end:url(#arrowhead); }
+      .label { font: 12px Segoe UI,Arial; fill:#333; }
+      .bg { fill:#f6f8fa; }
+    </style>
+    <marker id="arrowhead" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+      <path d="M 0 0 L 10 5 L 0 10 z" fill="#555" />
+    </marker>
+  </defs>
+  <rect class="bg" x="0" y="0" width="940" height="240"/>
+
+  <!-- Step 1 -->
+  <rect class="box2" x="20" y="40" width="220" height="80"/>
+  <text class="text" x="30" y="70">Install-VSCodePortable.ps1</text>
+  <text class="text" x="30" y="92">Prépare l’installation portable</text>
+
+  <!-- Arrow 1 -->
+  <path class="arrow" d="M 240 80 L 320 80"/>
+
+  <!-- Step 2 -->
+  <rect class="box" x="320" y="40" width="220" height="80"/>
+  <text class="text" x="330" y="70">Télécharge l’archive VS Code</text>
+  <text class="text" x="330" y="92">Win32-*-archive/stable</text>
+
+  <!-- Arrow 2 -->
+  <path class="arrow" d="M 540 80 L 620 80"/>
+
+  <!-- Step 3 -->
+  <rect class="box2" x="620" y="40" width="300" height="80"/>
+  <text class="text" x="630" y="70">Extrait vers %TEMP%/VSCode-Portable/App</text>
+  <text class="text" x="630" y="92">Crée le dossier portable data/</text>
+
+  <!-- Arrow 3 down -->
+  <path class="arrow" d="M 770 120 L 770 170"/>
+  <text class="label" x="780" y="150">Ensuite</text>
+
+  <!-- Step 4 -->
+  <rect class="box" x="440" y="160" width="260" height="70"/>
+  <text class="text" x="450" y="188">Installe les extensions</text>
+  <text class="text" x="450" y="209">.vsix locaux + IDs (Marketplace)</text>
+
+  <!-- Arrow 4 -->
+  <path class="arrow" d="M 700 195 L 820 195"/>
+
+  <!-- Step 5 -->
+  <rect class="box2" x="820" y="160" width="100" height="70"/>
+  <text class="text" x="830" y="190">Lance</text>
+  <text class="text" x="830" y="210">VS Code</text>
+
+  <!-- Legend -->
+  <rect x="20" y="150" width="14" height="14" class="box"/>
+  <text class="label" x="40" y="161">Téléchargement / Extensions</text>
+  <rect x="20" y="172" width="14" height="14" class="box2"/>
+  <text class="label" x="40" y="183">Script / Extraction / Lancement</text>
+</svg>
+
