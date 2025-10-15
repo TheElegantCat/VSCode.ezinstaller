@@ -9,8 +9,8 @@ Desktop.ini
 
 # Portable payload/cache
 VSCode-Portable/
+VSCode.ezinstaller/
 *.zip
 
 # Extensions binaries (keep repo light)
 *.vsix
-
